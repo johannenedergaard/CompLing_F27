@@ -1,6 +1,6 @@
-# Computational Linguistics - Spring 26
+# Computational Linguistics - Spring 27
 I will upload new files to this repository as the class progresses.
-You can use navigate to your CompLing_F26 folder with the `cd Your_Folder_Path` function, and then use `git pull` to download all new elements.
+You can navigate to your CompLing_F27 folder with the `cd Your_Folder_Path` function, and then use `git pull` to download all new elements.
 
 
 ## Setup Guide
@@ -22,7 +22,7 @@ You will:
 
 ### 1. Start a UCloud Run
 
-1. Go to CompLing-F26 workspace
+1. Go to CompLing-F27 workspace
 2. Start a *Coder Python* run
 3. Fill out necessary inputs.
 4. Open Interface
@@ -40,10 +40,10 @@ Once you are located in your memberfiles, you are able to download the exercise 
 
 #### 3.1. If this is the first time you download the files
 1. Find the url for this repository at the `<> Code`-button
-2. Run `git clone https://github.com/lauritswl/CompLing_F26.git` in the terminal
+2. Run `git clone https://github.com/johannenedergaard/CompLing_F27.git` in the terminal
 
 #### 3.2. If you already have the CompLing_F26 folder
-1. Make sure you navigate to your CompLing folder - i.e. `cd CompLing_F26`
+1. Make sure you navigate to your CompLing folder - i.e. `cd CompLing_F27`
 2. Use the `git pull` command, you don't need to use a url for this command.
 
 ### 5. Start working on the Python tasks  
